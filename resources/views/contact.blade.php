@@ -6,6 +6,6 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>This is the contact page</h1>
+    <h1>This is the contact page from controller</h1>
 </body>
 </html>
