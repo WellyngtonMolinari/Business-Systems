@@ -7,5 +7,6 @@
 </head>
 <body>
     <h1>This is the contact page from controller</h1>
+    <a href="{{ route('about.page') }}"> About </a>
 </body>
 </html>
