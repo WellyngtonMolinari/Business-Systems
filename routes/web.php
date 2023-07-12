@@ -3,7 +3,8 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Demo\DemoController;
 
-Route::get('/', function () {
+Route::get('/', function () 
+{
     return view('welcome');
 });
 
