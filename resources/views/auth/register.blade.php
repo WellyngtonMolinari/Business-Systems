@@ -76,8 +76,7 @@
     <div class="form-group mb-3 row">
         <div class="col-12">
             <div class="custom-control custom-checkbox">
-                <input type="checkbox" class="custom-control-input" id="customCheck1">
-                <label class="form-label ms-1 fw-normal" for="customCheck1">I accept <a href="#" class="text-muted">Terms and Conditions</a></label>
+                
             </div>
         </div>
     </div>
