@@ -46,7 +46,7 @@
                             </span>
                         </a>
                     </div>
-                    <p class="text-muted mb-4 mt-3">Enter your email address and password to access admin panel.</p>
+                    <p class="text-muted mb-4 mt-3">Enter your credentials to access admin panel.</p>
                 </div>
 
             <form method="POST" action="{{ route('login') }}">
