@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use App\Models\User;
+use Illuminate\Support\Facades\Hash;
 
 class AdminController extends Controller
 {
@@ -66,6 +67,38 @@ class AdminController extends Controller
     public function ChangePassword()
     {
         return view('admin.change_password');
+    }
+
+    public function UpdatePassword(Request $request)
+    {
+        // Validation
+        $request->validate([
+            'old_password' => 'required',
+            'new_password' => 'required|confirmed',
+        ]);
+
+        // Match old password
+        if (!Hash::check($request->old_password, auth::user()->password))
+        {
+            $notification = array(
+                'message' => 'Old password doesnt match!',
+                'alert-type' => 'error'
+            );
+
+            return back()->with($notification);
+        }
+
+        // Update new password
+
+        User::whereId(auth()->user()->id)->update([
+            'password' => Hash::make($request->new_password)
+        ]);
+
+        $notification = array(
+            'message' => 'Password changed successfully!',
+            'alert-type' => 'success'
+        );
+        return back()->with($notification);
     }
 
 }
