@@ -70,4 +70,10 @@ class EmployeeController extends Controller
 
     } // End method
 
+    public function EditEmployee($id)
+    {
+        $employee = Employee::findOrFail($id);
+        return view('backend.employee.edit_employee',compact('employee'));
+    } // End method
+
 }
