@@ -55,13 +55,19 @@
             <div class="mb-3">
                 <label for="login" class="form-label">Email/Name/Phone</label>
 
-                <input class="form-control" name="login" type="text" id="login" required="" placeholder="Enter your login">
+                <input class="form-control @error('login') is-invalid @enderror" name="login" type="text" id="login" required="" placeholder="Enter your login">
+@error('login')
+<spawn class="text-danger"> {{ $message }} </span>
+@enderror
             </div>
 
             <div class="mb-3">
                 <label for="password" class="form-label">Password</label>
                 <div class="input-group input-group-merge">
-                    <input type="password" id="password" name="password" class="form-control" placeholder="Enter your password">
+                    <input type="password" id="password" name="password" class="form-control @error('login') is-invalid @enderror" placeholder="Enter your password">
+@error('password')
+<spawn class="text-danger"> {{ $message }} </span>
+@enderror
                     <div class="input-group-text" data-password="false">
                         <span class="password-eye"></span>
                     </div>
