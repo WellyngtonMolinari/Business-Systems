@@ -75,9 +75,9 @@ Route::middleware(['auth'])->group(function()
     Route::get('/all/supplier','AllSupplier')->name('all.supplier');
     Route::get('/add/supplier','AddSupplier')->name('add.supplier');
     Route::post('/store/supplier','StoreSupplier')->name('supplier.store');
-    Route::get('/edit/customer/{id}','EditCustomer')->name('edit.customer');
-    Route::post('/update/customer','UpdateCustomer')->name('customer.update');
-    Route::get('/delete/customer/{id}','DeleteCustomer')->name('delete.customer');
+    Route::get('/edit/supplier/{id}','EditSupplier')->name('edit.supplier');
+    Route::post('/update/supplier','UpdateSupplier')->name('supplier.update');
+    Route::get('/delete/supplier/{id}','DeleteSupplier')->name('delete.supplier');
     });
 
 }); // End User Middleware
