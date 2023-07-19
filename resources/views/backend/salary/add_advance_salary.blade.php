@@ -89,7 +89,6 @@
             <label for="firstname" class="form-label">Salary Year    </label>
            <select name="year" class="form-select @error('year') is-invalid @enderror" id="example-select">
                     <option selected disabled >Select Year </option>
-                    <option value="2022">2022</option>
                     <option value="2023">2023</option>
                     <option value="2024">2024</option>
                     <option value="2025">2025</option>
