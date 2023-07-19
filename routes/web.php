@@ -91,9 +91,15 @@ Route::middleware(['auth'])->group(function()
 
         Route::get('/edit/advance/salary/{id}','EditAdvanceSalary')->name('edit.advance.salary');
         Route::post('/advance/salary/update','AdvanceSalaryUpdate')->name('advance.salary.update');
-        Route::get('/delete/advance/salary/{id}','DeleteAdvanceSalary')->name('delete.advance.salary');
-        
+        Route::get('/delete/advance/salary/{id}','DeleteAd  vanceSalary')->name('delete.advance.salary');
+
         });
+
+    /// Pay Salary All Route 
+    Route::controller(SalaryController::class)->group(function(){
+
+        Route::get('/pay/salary','PaySalary')->name('pay.salary');
+    });
 
 }); // End User Middleware
 
