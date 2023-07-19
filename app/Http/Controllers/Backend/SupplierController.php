@@ -144,21 +144,28 @@ class SupplierController extends Controller
 
 
 
-public function DeleteSupplier($id){
+    public function DeleteSupplier($id){
 
-    $supplier_img = Supplier::findOrFail($id);
-    $img = $supplier_img->image;
-    unlink($img);
+        $supplier_img = Supplier::findOrFail($id);
+        $img = $supplier_img->image;
+        unlink($img);
 
-    Supplier::findOrFail($id)->delete();
+        Supplier::findOrFail($id)->delete();
 
-    $notification = array(
-        'message' => 'Supplier Deleted Successfully',
-        'alert-type' => 'success'
-    );
+        $notification = array(
+            'message' => 'Supplier Deleted Successfully',
+            'alert-type' => 'success'
+        );
 
-    return redirect()->back()->with($notification); 
+        return redirect()->back()->with($notification); 
 
-} // End Method 
+    } // End Method 
+
+    public function DetailsSupplier($id){
+
+        $supplier = Supplier::findOrFail($id);
+        return view('backend.supplier.details_supplier',compact('supplier'));
+
+    } // End Method 
 
 }
