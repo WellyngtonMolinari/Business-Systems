@@ -100,4 +100,18 @@ class SalaryController extends Controller
     }// End Method 
 
 
+    public function DeleteAdvanceSalary($id){
+
+        AdvanceSalary::findOrFail($id)->delete();
+
+        $notification = array(
+            'message' => 'AdvanceSalary Deleted Successfully',
+            'alert-type' => 'success'
+        );
+
+        return redirect()->back()->with($notification); 
+
+    } // End Method 
+
+
 }
