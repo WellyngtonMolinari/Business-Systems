@@ -91,12 +91,12 @@
                 <div class="collapse" id="salary">
                     <ul class="nav-second-level">
                         <li>
-                            <a href="{{ route('add.advance.salary') }}">Add Advance Salary</a>
+                            <a href="{{ route('all.advance.salary') }}">All Advance Salary</a>
                         </li>
                         <li>
-                            <a href="{{ route('add.supplier') }}">All Advance Salary</a>
+                            <a href="{{ route('add.advance.salary') }}">Add Advance Salary</a>
                         </li>
-    
+                       
                     </ul>
                 </div>
             </li>
