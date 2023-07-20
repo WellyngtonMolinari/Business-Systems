@@ -7,6 +7,7 @@ use App\Http\Controllers\Backend\EmployeeController;
 use App\Http\Controllers\Backend\CustomerController;
 use App\Http\Controllers\Backend\SupplierController;
 use App\Http\Controllers\Backend\SalaryController;
+use App\Http\Controllers\Backend\AttendenceController;
 
 /*
 |--------------------------------------------------------------------------
@@ -105,5 +106,13 @@ Route::middleware(['auth'])->group(function()
         Route::get('/history/salary/{id}','HistorySalary')->name('history.salary');
     });
 
+
+    ///Attendence All Route 
+    Route::controller(AttendenceController::class)->group(function(){
+
+    Route::get('/employee/attend/list','EmployeeAttendenceList')->name('employee.attend.list'); 
+    
+    });
+    
 }); // End User Middleware
 
