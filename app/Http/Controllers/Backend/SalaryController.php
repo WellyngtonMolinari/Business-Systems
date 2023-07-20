@@ -119,4 +119,12 @@ class SalaryController extends Controller
         $employee = Employee::latest()->get();
         return view('backend.salary.pay_salary',compact('employee'));
     }// End Method 
+
+    public function PayNowSalary($id){
+
+        $paysalary = Employee::findOrFail($id);
+        return view('backend.salary.paid_salary',compact('paysalary'));
+
+    }// End Method 
+
 }
