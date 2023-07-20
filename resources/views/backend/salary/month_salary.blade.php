@@ -51,7 +51,8 @@
                 <td>{{ $item['employee']['salary'] }}</td>
                 <td><span class="badge bg-success"> Full Paid </span> </td>
                 <td>
-<a href="{{ route('edit.advance.salary',$item->id) }}" class="btn btn-blue rounded-pill waves-effect waves-light">History</a> 
+<a href="{{ route('history.salary', $item['employee']['id']) }}" class="btn btn-blue rounded-pill waves-effect waves-light">History</a>
+
 
                 </td>
             </tr>

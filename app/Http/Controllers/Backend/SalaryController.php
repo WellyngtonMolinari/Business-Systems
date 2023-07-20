@@ -160,4 +160,18 @@ class SalaryController extends Controller
 
     }// End Method 
 
+    public function HistorySalary($id)
+{
+    // Fetch the salary history for the specified employee ID
+    $historysalary = PaySalary::where('employee_id', $id)->get();
+
+    // Make sure the employee exists and there is salary history data
+    if (!$historysalary->isEmpty()) {
+        return view('backend.salary.history_salary', compact('historysalary'));
+    } else {
+        // Redirect or display an error message if no history found
+        return redirect()->route('pay.salary')->with('error', 'No salary history found for this employee.');
+    }
+}
+
 }
