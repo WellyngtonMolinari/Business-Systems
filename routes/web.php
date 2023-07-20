@@ -137,6 +137,7 @@ Route::middleware(['auth'])->group(function()
 
         Route::get('/all/product','AllProduct')->name('all.product');
         Route::get('/add/product','AddProduct')->name('add.product');
+        Route::post('/store/product','StoreProduct')->name('product.store');
         
     });
 
