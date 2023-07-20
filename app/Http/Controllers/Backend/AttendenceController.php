@@ -25,7 +25,7 @@ class AttendenceController extends Controller
     public function EmployeeAttendenceStore(Request $request){
 
         Attendence::where('date',date('Y-m-d',strtotime($request->date)))->delete();
-        
+
         $countemployee = count($request->employee_id);
 
         for ($i=0; $i < $countemployee ; $i++) { 
@@ -54,6 +54,12 @@ class AttendenceController extends Controller
 
    }// End Method 
 
+   public function ViewEmployeeAttendence($date){
 
+        $details = Attendence::where('date',$date)->get();
+    return view('backend.attendence.details_employee_attend',compact('details'));
+
+
+    }// End Method 
 
 }

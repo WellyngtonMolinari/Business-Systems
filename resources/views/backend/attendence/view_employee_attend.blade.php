@@ -44,7 +44,7 @@
                 <td>{{ date('Y-m-d', strtotime($item->date))  }}</td>
                 <td>
 <a href="{{ route('employee.attend.edit',$item->date) }}" class="btn btn-blue rounded-pill waves-effect waves-light">Edit</a>
-<a href=" " class="btn btn-danger rounded-pill waves-effect waves-light" >View</a>
+<a href="{{ route('employee.attend.view',$item->date) }}" class="btn btn-danger rounded-pill waves-effect waves-light" >View</a>
 
                 </td>
             </tr>
