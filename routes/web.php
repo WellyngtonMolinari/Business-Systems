@@ -142,6 +142,8 @@ Route::middleware(['auth'])->group(function()
         Route::post('/update/product','UpdateProduct')->name('product.update');
         Route::get('/delete/product/{id}','DeleteProduct')->name('delete.product');
         
+        Route::get('/barcode/product/{id}','BarcodeProduct')->name('barcode.product');
+        
     });
 
 }); // End User Middleware
