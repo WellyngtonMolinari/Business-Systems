@@ -7,6 +7,8 @@ use Illuminate\Http\Request;
 use App\Models\Product;
 use Intervention\Image\Facades\Image;
 use Carbon\Carbon; 
+use App\Models\Category;
+use App\Models\Supplier;
 
 class ProductController extends Controller
 {
@@ -19,6 +21,11 @@ class ProductController extends Controller
 
 
 
+   public function AddProduct(){
 
+    $category = Category::latest()->get();
+    $supplier = Supplier::latest()->get();
+    return view('backend.product.add_product',compact('category','supplier'));
+   }// End Method 
 
 }
