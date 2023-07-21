@@ -172,6 +172,7 @@ Route::middleware(['auth'])->group(function()
     Route::get('/pos','Pos')->name('pos');
     Route::post('/add-cart','AddCart');
     Route::get('/allitem','AllItem');
+    Route::post('/cart-update/{rowId}','CartUpdate');
    
    
    });
