@@ -35,4 +35,12 @@ class PosController extends Controller
 
 
     } // End Method 
+
+    public function AllItem(){
+
+        $product_item = CartFacade::getContent();
+
+        return view('backend.pos.text_item',compact('product_item'));
+
+    } // End Method 
 }

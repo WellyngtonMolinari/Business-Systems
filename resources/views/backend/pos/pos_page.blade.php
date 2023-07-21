@@ -39,17 +39,24 @@
                                 <th>Action</th>
                             </tr>
                         </thead>
+                    @php
+        $allcart = Cart::getContent();
+                    @endphp
                         <tbody>
+                            @foreach($allcart as $cart)
                             <tr>
-                                <td>Mark</td>
+                                <td>{{ $cart->name }}</td>
                                 <td>
-                <input type="number" value="0" style="width:40px;" min="1">
+        <input type="number" value="{{ $cart->qty }}" style="width:40px;" min="1">
+        <button type="submit" class="btn btn-sm btn-success" style="margin-top:-2px ;"> <i class="fas fa-check"></i> </button>  
                                 </td>
-                                <td>334</td>
-                                <td>43543</td>
-                                <td> <a href=""><i class="fas fa-trash-alt" style="color:#ffffff"></i></a> </td>
+                <td>{{ $cart->price }}</td>
+                <td>{{ $cart->price*$cart->qty }}</td>
+                                <td> <a href=""><i class="fas fa-trash-alt" style="color:#000000"></i></a> </td>
                             </tr>
             
+                            @endforeach
+                            
                         </tbody>
                     </table>
                 </div>
@@ -57,10 +64,10 @@
             
                 <div class="bg-primary">
                     <br>
-                    <p style="font-size:18px; color:#fff"> Quantity : 3434 </p>
-                    <p style="font-size:18px; color:#fff"> SubTotal : 3434 </p>
-                    <p style="font-size:18px; color:#fff"> Vat : 3434 </p>
-                    <p><h2 class="text-white"> Total </h2> <h1 class="text-white"> 3434</h1>   </p>
+                    <p style="font-size:18px; color:#000000"> Quantity : 3434 </p>
+                    <p style="font-size:18px; color:#000000"> SubTotal : 3434 </p>
+                    <p style="font-size:18px; color:#000000"> Vat : 3434 </p>
+                    <p><h2 class="text-black"> Total </h2> <h1 class="text-black"> 3434</h1>   </p>
                      <br>
                 </div>
             
