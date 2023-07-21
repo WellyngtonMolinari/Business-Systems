@@ -146,6 +146,7 @@ Route::middleware(['auth'])->group(function()
         Route::get('/import/product','ImportProduct')->name('import.product');
 
         Route::get('/export','Export')->name('export');
+        Route::post('/import','Import')->name('import');
         
     });
 
