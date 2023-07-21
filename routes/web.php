@@ -11,6 +11,7 @@ use App\Http\Controllers\Backend\AttendenceController;
 use App\Http\Controllers\Backend\CategoryController;
 use App\Http\Controllers\Backend\ProductController;
 use App\Http\Controllers\Backend\ExpenseController;
+use App\Http\Controllers\Backend\PosController;
 
 /*
 |--------------------------------------------------------------------------
@@ -165,5 +166,12 @@ Route::middleware(['auth'])->group(function()
     });
 
 
+    ///Expense All Route 
+    Route::controller(PosController::class)->group(function(){
+
+    Route::get('/pos','Pos')->name('pos');
+   
+   
+   });
 }); // End User Middleware
 
