@@ -10,14 +10,25 @@ use Gloudemans\Shoppingcart\Facades\Cart;
 
 
 
+
 class PosController extends Controller
 {
     public function Pos(){
         $product = Product::latest()->get();
         $customer = Customer::latest()->get();
         return view('backend.pos.pos_page',compact('product','customer'));
+    } // End Method
 
-    } // End Method 
+    public function AddCart(Request $request){
+
+        CartFacade::add([
+            'id' => $request->id, 
+            'name' => $request->name,
+            'price' => $request->price, 
+            'quantity' => $request->qty,
+            'attributes' => [array()]]);
+
+
 
     public function AddCart(Request $request){
 
@@ -30,10 +41,12 @@ class PosController extends Controller
             'options' => ['size' => 'large']]);
 
 
+
          $notification = array(
             'message' => 'Product Added Successfully',
             'alert-type' => 'success'
         );
+
 
         return redirect()->back()->with($notification);
 
@@ -78,6 +91,16 @@ class PosController extends Controller
     } // End Method 
 
 
+        return redirect()->back()->with($notification);
 
 
+    } // End Method 
+
+    public function AllItem(){
+
+        $product_item = CartFacade::getContent();
+
+        return view('backend.pos.text_item',compact('product_item'));
+
+    } // End Method 
 }

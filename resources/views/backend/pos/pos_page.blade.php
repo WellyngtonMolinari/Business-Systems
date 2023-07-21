@@ -41,14 +41,17 @@
                         </thead>
 
 
+
                     @php
                     $allcart = Cart::content();
+
                     @endphp
                         <tbody>
                             @foreach($allcart as $cart)
                             <tr>
                                 <td>{{ $cart->name }}</td>
                                 <td>
+
         <form method="post" action="{{ url('/cart-update/'.$cart->rowId) }}">
             @csrf
 
@@ -63,6 +66,7 @@
                             </tr>
             
                             @endforeach
+
                         </tbody>
                     </table>
                 </div>
@@ -70,10 +74,12 @@
             
                 <div class="bg-primary">
                     <br>
+
 <p style="font-size:18px; color:#fff"> Quantity : {{ Cart::count() }} </p>
 <p style="font-size:18px; color:#fff"> SubTotal : {{ Cart::subtotal() }} </p>
 <p style="font-size:18px; color:#fff"> Vat : {{ Cart::tax() }} </p>
 <p><h2 class="text-white"> Total </h2> <h1 class="text-white"> {{ Cart::total() }}</h1>   </p>
+
                      <br>
                 </div>
             
@@ -134,6 +140,7 @@
             @foreach($product as $key=> $item)
             <tr>
 
+
         <form method="post" action="{{ url('/add-cart') }}">
             @csrf
     
@@ -150,6 +157,7 @@
         </button>
     </td>
         </form>
+
 
             </tr>
             @endforeach
