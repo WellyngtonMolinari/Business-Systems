@@ -120,14 +120,24 @@
         <tbody>
             @foreach($product as $key=> $item)
             <tr>
-                <td>{{ $key+1 }}</td>
-                <td> <img src="{{ asset($item->product_image) }}" style="width:50px; height: 40px;"> </td>
-                <td>{{ $item->product_name }}</td>
-                <td>
-                    <button type="submit" style="font-size: 20px; color: #38ff7e; background: transparent; border: none; ">
-                        <i class="fas fa-plus-circle"></i>
-                    </button>
-                </td>
+
+        <form method="post" action="{{ url('/add-cart') }}">
+            @csrf
+    
+            <input type="hidden" name="id" value="{{ $item->id }}">
+            <input type="hidden" name="name" value="{{ $item->product_name }}">
+            <input type="hidden" name="qty" value="1">
+            <input type="hidden" name="price" value="{{ $item->selling_price }}">
+    <td>{{ $key+1 }}</td>
+    <td> <img src="{{ asset($item->product_image) }}" style="width:50px; height: 40px;"> </td>
+    <td>{{ $item->product_name }}</td>
+    <td>
+        <button type="submit" style="font-size: 20px; color: #38ff7e; background: transparent; border: none; ">
+            <i class="fas fa-plus-circle"></i>
+        </button>
+    </td>
+        </form>
+
             </tr>
             @endforeach
         </tbody>
