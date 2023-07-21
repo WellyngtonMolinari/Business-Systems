@@ -166,11 +166,11 @@ Route::middleware(['auth'])->group(function()
     });
 
 
-    ///Expense All Route 
+    ///AddCart All Route 
     Route::controller(PosController::class)->group(function(){
 
     Route::get('/pos','Pos')->name('pos');
-   
+    Route::post('/add-cart','AddCart');
    
    });
 }); // End User Middleware
