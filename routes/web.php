@@ -151,11 +151,11 @@ Route::middleware(['auth'])->group(function()
         
     });
 
-    ///Category All Route 
+    ///Expense All Route 
     Route::controller(ExpenseController::class)->group(function(){
 
     Route::get('/add/expense','AddExpense')->name('add.expense');
-    
+    Route::post('/store/expense','StoreExpense')->name('expense.store');
     });
 
 
