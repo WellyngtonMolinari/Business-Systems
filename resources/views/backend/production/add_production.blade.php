@@ -145,10 +145,10 @@
         </div>
 
 
-
+    
 
    <div class="col-md-12">
-<div class="mb-3">
+<div class="form-group mb-3">
         <label for="example-fileinput" class="form-label">Imagem</label>
         <input type="file" name="production_image" id="image" class="form-control">
 
@@ -252,6 +252,9 @@
                 selling_price: {
                     required : true,
                 },
+                production_image: {
+                    required : true,
+                },
             },
             messages :{
                 production_name: {
@@ -274,6 +277,9 @@
                 },
                 selling_price: {
                     required : 'Digite o preço de Venda',
+                },
+                production_image: {
+                    required : 'Selecione imagem',
                 },
             },
             errorElement : 'span', 
