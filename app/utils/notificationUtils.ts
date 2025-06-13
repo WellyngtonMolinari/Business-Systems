@@ -69,7 +69,7 @@ export const scheduleNotification = (
   mealTitle: string,
   mealTime: string,
   callback?: () => void
-): number | null => {
+): NodeJS.Timeout | null => {
   const timeUntil = getTimeUntilMeal(mealTime);
   
   if (timeUntil <= 0) {
@@ -104,7 +104,7 @@ export const scheduleReminderNotification = (
   mealTitle: string,
   mealTime: string,
   callback?: () => void
-): number | null => {
+): NodeJS.Timeout | null => {
   const timeUntil = getTimeUntilMeal(mealTime) - (15 * 60 * 1000); // 15 minutos antes
   
   if (timeUntil <= 0) {
@@ -134,13 +134,13 @@ export const scheduleReminderNotification = (
 };
 
 // Cancelar notificação agendada
-export const cancelScheduledNotification = (timeoutId: number): void => {
+export const cancelScheduledNotification = (timeoutId: NodeJS.Timeout): void => {
   clearTimeout(timeoutId);
 };
 
 // Gerenciador de múltiplas notificações
 export class NotificationManager {
-  private scheduledNotifications: Map<string, number[]> = new Map();
+  private scheduledNotifications: Map<string, NodeJS.Timeout[]> = new Map();
 
   // Agendar todas as notificações para uma refeição
   scheduleForMeal(
@@ -154,7 +154,7 @@ export class NotificationManager {
   ): void {
     this.cancelForMeal(mealId);
 
-    const timeoutIds: number[] = [];
+    const timeoutIds: NodeJS.Timeout[] = [];
 
     // Notificação principal
     const mainTimeoutId = scheduleNotification(mealId, mealTitle, mealTime, options.callback);
