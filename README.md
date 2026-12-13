@@ -36,3 +36,8 @@ Este repositório reúne **21 projetos**, preservados em pastas individuais dent
 - Este repositório agrupador está privado; sua visibilidade pode ser revista separadamente antes de qualquer divulgação pública.
 
 [Voltar ao perfil principal](https://github.com/WellyngtonMolinari)
+
+
+## Catálogo de projetos
+
+Consulte o [catálogo de projetos](CATALOGO.md) para visualizar o inventário.
