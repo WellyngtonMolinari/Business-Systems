@@ -1,0 +1,29 @@
+{
+  "destination": "WellyngtonMolinari/Business-Systems",
+  "visibility": "private",
+  "source_repositories": [
+    "Pizzaria-Luna",
+    "ManagementSystem",
+    "FullstackPOS",
+    "laravel-point-of-sale",
+    "laravel-hotelmanagement",
+    "laravel-property-management",
+    "laravel-car-dealership",
+    "LaravelProjects",
+    "LaravelAWSDeploy",
+    "PHPTest",
+    "phpbrew",
+    "basic",
+    "Cantina-Total",
+    "PainelPedidos",
+    "cadastro-produtos",
+    "healthcare",
+    "kdatracker",
+    "dieta",
+    "dieta-simples",
+    "nova-dieta",
+    "Ecoar"
+  ],
+  "source_repositories_not_found_or_unavailable": [],
+  "history": "git subtree import without --squash"
+}
