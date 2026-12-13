@@ -1,0 +1,1 @@
+<img src="{{ asset('logo/Techmind.png') }}" width="100px">
