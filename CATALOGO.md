@@ -1,35 +1,45 @@
-# Business-Systems - Project Catalog
+# Business Systems — Catálogo de Projetos
 
-Project index for the Business-Systems repository.
+Repositório privado que reúne sistemas comerciais, aplicações web e experimentos com PHP, Laravel, JavaScript e serviços externos.
 
-## Projects
+## Projetos com funcionalidades identificadas
 
-| Project | Description |
+| Projeto | Descrição baseada no código | Estágio / observações |
+|---|---|---|
+| **Cantina-Total** | Interface para selecionar itens e quantidades, calcular o total e o troco com limite de consumo. | **Demonstração funcional de frontend**; não é um sistema completo de vendas. |
+| **PainelPedidos** | Painel de pedidos com colunas por status, atualização via Firebase Realtime Database e dashboard de vendas. | **Protótipo integrado**; notificações dependem de API Node local e configuração Firebase. |
+| **FullstackPOS** | Sistema Laravel com módulos de funcionários, clientes, fornecedores, salários, presença, categorias, produtos, despesas e ponto de venda. | **Em desenvolvimento / revisão necessária**; estrutura ampla, mas os controladores precisam de correção e testes antes de ser considerado concluído. |
+| **PHPTest** | Sistema de gestão de fábrica com módulos de funcionários, inventário, trabalhos, pedidos e salários. | **Projeto legado** em CodeIgniter, MySQL e Bootstrap; requer ambiente e revisão. |
+| **Ecoar** | Website estático para divulgação de evento, com seções de detalhes, atração, local e contato. | **Protótipo de interface**; conteúdo e imagens de exemplo precisam ser substituídos. |
+| **healthcare** | Aplicação Next.js/React com dependências para tabelas, formulários, Appwrite e Twilio. | **Em desenvolvimento**; funcionalidades e integrações precisam de validação. |
+| **kdatracker** | Script Python que lê eventos TCPR de servidor King Arthur's Gold e envia estatísticas de kills/deaths para Firebase. | **Ferramenta funcional condicionada à configuração** de servidor, credenciais e Firebase. |
+
+## Projetos Laravel e PHP
+
+| Projeto | Descrição / classificação |
 |---|---|
-| [Cantina-Total](projects/Cantina-Total/) | Project directory |
-| [Ecoar](projects/Ecoar/) | Project directory |
-| [FullstackPOS](projects/FullstackPOS/) | Project directory |
-| [LaravelAWSDeploy](projects/LaravelAWSDeploy/) | Project directory |
-| [LaravelProjects](projects/LaravelProjects/) | Project directory |
-| [ManagementSystem](projects/ManagementSystem/) | Project directory |
-| [PHPTest](projects/PHPTest/) | Project directory |
-| [PainelPedidos](projects/PainelPedidos/) | Project directory |
-| [Pizzaria-Luna](projects/Pizzaria-Luna/) | Project directory |
-| [basic](projects/basic/) | Project directory |
-| [cadastro-produtos](projects/cadastro-produtos/) | Project directory |
-| [dieta](projects/dieta/) | Project directory |
-| [dieta-simples](projects/dieta-simples/) | Project directory |
-| [healthcare](projects/healthcare/) | Project directory |
-| [kdatracker](projects/kdatracker/) | Project directory |
-| [laravel-car-dealership](projects/laravel-car-dealership/) | Project directory |
-| [laravel-hotelmanagement](projects/laravel-hotelmanagement/) | Project directory |
-| [laravel-point-of-sale](projects/laravel-point-of-sale/) | Project directory |
-| [laravel-property-management](projects/laravel-property-management/) | Project directory |
-| [nova-dieta](projects/nova-dieta/) | Project directory |
-| [phpbrew](projects/phpbrew/) | Project directory |
+| **laravel-car-dealership** | Base de aplicação Laravel para gestão de concessionária; requer inspeção funcional e ambiente PHP. |
+| **laravel-hotelmanagement** | Base Laravel para gestão hoteleira; precisa de configuração e validação. |
+| **laravel-property-management** | Base Laravel para gestão de propriedades; precisa de configuração e validação. |
+| **laravel-point-of-sale** | Base Laravel para ponto de venda; precisa de configuração e validação. |
+| **LaravelAWSDeploy** | Materiais e arquivos relacionados a implantação Laravel na AWS. |
+| **LaravelProjects** | Coleção/índice de práticas com Laravel. |
+| **ManagementSystem** | Estrutura inicial de sistema de gestão; conteúdo ainda insuficiente para classificar como concluído. |
+| **basic** | Projeto PHP básico; requer revisão do escopo. |
+| **cadastro-produtos** | Aplicação web com estrutura Next.js; escopo e estado funcional ainda precisam ser verificados. |
+| **dieta** | Projeto de acompanhamento/organização de dieta; requer validação. |
+| **dieta-simples** | Projeto simples relacionado a dieta; requer validação. |
+| **nova-dieta** | Aplicação relacionada a planejamento de dieta; requer validação. |
+| **phpbrew** | Experimento/ferramenta PHP; requer revisão do escopo. |
+| **Pizzaria-Luna** | Template de restaurante Restaurantly/BootstrapMade, mantido como referência de interface — não classificado como produto autoral concluído. |
 
-## Notes
+## Tecnologias identificadas
 
-- Original project folders are preserved.
-- Migration manifests and Git history remain unchanged.
-- Consult each project directory for its own documentation.
+- **Backend:** PHP, Laravel, CodeIgniter, Python.
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap, React, Next.js.
+- **Dados e serviços:** MySQL, Firebase Realtime Database, Appwrite.
+- **Integrações:** APIs HTTP e serviços locais.
+
+## Critério de classificação
+
+“Funcional” indica que há um fluxo de uso identificável no código ou uma demonstração publicada. Não significa homologação, segurança auditada ou prontidão para produção. Projetos que dependem de credenciais, serviços externos ou correções permanecem marcados como protótipos ou em desenvolvimento.
