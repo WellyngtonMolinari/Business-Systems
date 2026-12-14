@@ -1,6 +1,6 @@
 # Business Systems — Catálogo de Projetos
 
-Repositório privado que reúne sistemas comerciais, aplicações web e experimentos com PHP, Laravel, JavaScript e serviços externos.
+Repositório público que reúne sistemas comerciais, aplicações web e experimentos com PHP, Laravel, JavaScript e serviços externos.
 
 ## Projetos com funcionalidades identificadas
 
