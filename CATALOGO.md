@@ -25,12 +25,12 @@ Repositório público que reúne sistemas comerciais, aplicações web e experim
 | **LaravelAWSDeploy** | Tutorial ilustrado, em português e inglês, ensinando a publicar aplicações Laravel em servidor AWS EC2/Ubuntu, com Nginx, PHP-FPM, MySQL/RDS e configuração de domínio. |
 | **LaravelProjects** | README-índice com instruções gerais para executar projetos Laravel e links para Car Dealership e Point of Sale; funciona como documentação, não como aplicação independente. |
 | **ManagementSystem** | Fragmento de um CMS/site institucional em Laravel, com painel administrativo, páginas, blog, categorias, portfólio e sliders; a pasta contém apenas parte da estrutura do projeto, sem arquivos suficientes para execução independente. |
-| **basic** | Projeto PHP básico; requer revisão do escopo. |
-| **cadastro-produtos** | Aplicação web com estrutura Next.js; escopo e estado funcional ainda precisam ser verificados. |
-| **dieta** | Projeto de acompanhamento/organização de dieta; requer validação. |
-| **dieta-simples** | Projeto simples relacionado a dieta; requer validação. |
-| **nova-dieta** | Aplicação relacionada a planejamento de dieta; requer validação. |
-| **phpbrew** | Experimento/ferramenta PHP; requer revisão do escopo. |
+| **basic** | Base de aplicação Laravel com autenticação, perfil de usuário, painel administrativo e páginas demonstrativas (sobre e contato). | **Projeto de estudo/estrutura inicial**, com painel e componentes de interface reaproveitáveis; não corresponde a um sistema comercial específico. |
+| **cadastro-produtos** | Diretório com estrutura inicial Next.js e um arquivo compactado chamado `marketplace-ads-tracker-nextjs.zip`. | **Conteúdo a reorganizar**: o nome da pasta não esclarece o projeto; o material compactado sugere um rastreador de anúncios de marketplace. Não tratar como cadastro de produtos sem revisar o conteúdo do ZIP. |
+| **dieta** | Aplicativo visual de cronograma de refeições, detalhes por refeição, estimativa de proteínas, progresso em relação à meta e indicação da próxima refeição. | **Uma das versões do projeto de controle alimentar**; compartilha a mesma base de refeições e valores nutricionais com `nova-dieta`. |
+| **dieta-simples** | Página simples de cronograma diário de refeições, com estimativa de proteína por refeição e resumo de quantidades mensais de alimentos. | **Versão estática e simplificada** do tema de controle alimentar, feita com HTML, CSS e JavaScript. |
+| **nova-dieta** | Aplicativo de cronograma alimentar com resumo de proteínas, horários das refeições, alertas de próxima refeição e configuração de notificações. | **Versão mais completa da família `dieta`**; contém recursos de notificações que podem ser incorporados à versão visual principal, evitando manter duas aplicações quase iguais. |
+| **phpbrew** | Cópia do projeto de código aberto PHPBrew, ferramenta de terceiros para instalar e alternar diferentes versões do PHP no ambiente local. | **Não é projeto autoral**; avaliar retirar do agrupador Business-Systems ou manter apenas como referência/documentação, sem apresentá-lo como trabalho próprio. |
 | **Pizzaria-Luna** | Site de apresentação de uma pizzaria de Jacutinga, com seções sobre a casa, cardápio, especiais, eventos, galeria, colaboradores, contato e link externo para pedidos. | **Projeto de site institucional**, baseado no template Restaurantly e adaptado à identidade da pizzaria; parte do texto e do cardápio ainda conserva conteúdo demonstrativo. |
 
 ## Tecnologias identificadas
