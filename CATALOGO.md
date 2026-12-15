@@ -27,10 +27,9 @@ Repositório público que reúne sistemas comerciais, aplicações web e experim
 | **ManagementSystem** | Fragmento de um CMS/site institucional em Laravel, com painel administrativo, páginas, blog, categorias, portfólio e sliders; a pasta contém apenas parte da estrutura do projeto, sem arquivos suficientes para execução independente. |
 | **basic** | Base de aplicação Laravel com autenticação, perfil de usuário, painel administrativo e páginas demonstrativas (sobre e contato). | **Projeto de estudo/estrutura inicial**, com painel e componentes de interface reaproveitáveis; não corresponde a um sistema comercial específico. |
 | **cadastro-produtos** | Diretório com estrutura inicial Next.js e um arquivo compactado chamado `marketplace-ads-tracker-nextjs.zip`. | **Conteúdo a reorganizar**: o nome da pasta não esclarece o projeto; o material compactado sugere um rastreador de anúncios de marketplace. Não tratar como cadastro de produtos sem revisar o conteúdo do ZIP. |
-| **dieta** | Aplicativo visual de cronograma de refeições, detalhes por refeição, estimativa de proteínas, progresso em relação à meta e indicação da próxima refeição. | **Uma das versões do projeto de controle alimentar**; compartilha a mesma base de refeições e valores nutricionais com `nova-dieta`. |
-| **dieta-simples** | Página simples de cronograma diário de refeições, com estimativa de proteína por refeição e resumo de quantidades mensais de alimentos. | **Versão estática e simplificada** do tema de controle alimentar, feita com HTML, CSS e JavaScript. |
-| **nova-dieta** | Aplicativo de cronograma alimentar com resumo de proteínas, horários das refeições, alertas de próxima refeição e configuração de notificações. | **Versão mais completa da família `dieta`**; contém recursos de notificações que podem ser incorporados à versão visual principal, evitando manter duas aplicações quase iguais. |
-| **phpbrew** | Cópia do projeto de código aberto PHPBrew, ferramenta de terceiros para instalar e alternar diferentes versões do PHP no ambiente local. | **Não é projeto autoral**; avaliar retirar do agrupador Business-Systems ou manter apenas como referência/documentação, sem apresentá-lo como trabalho próprio. |
+| **dieta** | Versão anterior do aplicativo de controle alimentar, com apresentação visual, progresso de proteínas, temporizador e janela de detalhes das refeições. | **Código de referência/arquivo de origem**; os recursos de detalhes e temporizador foram incorporados à versão principal `nova-dieta`. Não manter como aplicação independente no portfólio. |
+| **dieta-simples** | Página simples de cronograma diário de refeições, com estimativa de proteína por refeição e resumo de quantidades mensais de alimentos. | **Exercício histórico de HTML, CSS e JavaScript**; fica preservado como registro de aprendizado, sem ser tratado como aplicativo principal. |
+| **nova-dieta** | Aplicativo principal de cronograma alimentar, com resumo de proteínas, horários das refeições, alertas, notificações, detalhes individuais de cada refeição e timer rápido. | **Versão consolidada da família de projetos de dieta**; incorpora os recursos visuais de detalhes e temporizador da versão `dieta`, além das notificações. É a única versão a destacar no portfólio. |
 | **Pizzaria-Luna** | Site de apresentação de uma pizzaria de Jacutinga, com seções sobre a casa, cardápio, especiais, eventos, galeria, colaboradores, contato e link externo para pedidos. | **Projeto de site institucional**, baseado no template Restaurantly e adaptado à identidade da pizzaria; parte do texto e do cardápio ainda conserva conteúdo demonstrativo. |
 
 ## Tecnologias identificadas
@@ -43,3 +42,8 @@ Repositório público que reúne sistemas comerciais, aplicações web e experim
 ## Critério de classificação
 
 “Funcional” indica que há um fluxo de uso identificável no código ou uma demonstração publicada. Não significa homologação, segurança auditada ou prontidão para produção. Projetos que dependem de credenciais, serviços externos ou correções permanecem marcados como protótipos ou em desenvolvimento.
+
+
+## Referências externas (não autorais)
+
+- **phpbrew** — cópia do projeto de código aberto PHPBrew, ferramenta de terceiros para instalar e alternar versões do PHP. Não deve ser apresentado como projeto desenvolvido pelo proprietário deste repositório.
