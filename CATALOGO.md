@@ -18,13 +18,13 @@ Repositório público que reúne sistemas comerciais, aplicações web e experim
 
 | Projeto | Descrição / classificação |
 |---|---|
-| **laravel-car-dealership** | Base de aplicação Laravel para gestão de concessionária; requer inspeção funcional e ambiente PHP. |
-| **laravel-hotelmanagement** | Base Laravel para gestão hoteleira; precisa de configuração e validação. |
-| **laravel-property-management** | Base Laravel para gestão de propriedades; precisa de configuração e validação. |
-| **laravel-point-of-sale** | Base Laravel para ponto de venda; precisa de configuração e validação. |
-| **LaravelAWSDeploy** | Materiais e arquivos relacionados a implantação Laravel na AWS. |
-| **LaravelProjects** | Coleção/índice de práticas com Laravel. |
-| **ManagementSystem** | Estrutura inicial de sistema de gestão; conteúdo ainda insuficiente para classificar como concluído. |
+| **laravel-car-dealership** | Projeto Laravel de estudo com site público e painel administrativo para conteúdo, páginas, portfólio, galeria e blog; apesar do nome, o código inspecionado se concentra em CMS/site institucional. |
+| **laravel-hotelmanagement** | Sistema Laravel de gestão hoteleira: quartos, tipos de quartos, reservas, hóspedes, equipe, relatórios, avaliações e painel administrativo. |
+| **laravel-property-management** | Sistema Laravel de gestão imobiliária: imóveis, tipos e localização, agentes, usuários, favoritos, comparação, chat e painel administrativo. |
+| **laravel-point-of-sale** | Sistema Laravel de comércio/PDV com produtos, categorias, estoque, vendas, pedidos, clientes, fornecedores, funcionários, salários, despesas e produção. |
+| **LaravelAWSDeploy** | Tutorial ilustrado, em português e inglês, ensinando a publicar aplicações Laravel em servidor AWS EC2/Ubuntu, com Nginx, PHP-FPM, MySQL/RDS e configuração de domínio. |
+| **LaravelProjects** | README-índice com instruções gerais para executar projetos Laravel e links para Car Dealership e Point of Sale; funciona como documentação, não como aplicação independente. |
+| **ManagementSystem** | Fragmento de um CMS/site institucional em Laravel, com painel administrativo, páginas, blog, categorias, portfólio e sliders; a pasta contém apenas parte da estrutura do projeto, sem arquivos suficientes para execução independente. |
 | **basic** | Projeto PHP básico; requer revisão do escopo. |
 | **cadastro-produtos** | Aplicação web com estrutura Next.js; escopo e estado funcional ainda precisam ser verificados. |
 | **dieta** | Projeto de acompanhamento/organização de dieta; requer validação. |
