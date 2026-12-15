@@ -5,12 +5,14 @@ interface MealCardProps {
   meal: Meal;
   onNotificationToggle?: (mealId: string, enabled: boolean) => void;
   notificationEnabled?: boolean;
+  onDetailClick?: () => void;
 }
 
 const MealCard: React.FC<MealCardProps> = ({ 
   meal, 
   onNotificationToggle, 
-  notificationEnabled = false 
+  notificationEnabled = false,
+  onDetailClick
 }) => {
   return (
     <div className="bg-white rounded-xl shadow-lg p-6 mb-4 border border-gray-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
@@ -59,6 +61,12 @@ const MealCard: React.FC<MealCardProps> = ({
           </div>
         ))}
       </div>
+
+      {onDetailClick && (
+        <button type="button" onClick={onDetailClick} className="mt-4 w-full rounded-lg bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700 transition hover:bg-blue-100">
+          Ver detalhes da refeição
+        </button>
+      )}
 
       {/* Total de proteína */}
       <div className="border-t pt-3">
