@@ -4,9 +4,11 @@ import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
 import Header from './components/Header';
 import MealCard from './components/MealCard';
+import MealDetailModal from './components/MealDetailModal';
+import MealTimer from './components/MealTimer';
 import DietSummary from './components/DietSummary';
 import NotificationScheduler from './components/NotificationScheduler';
-import { dietData } from './utils/dietData';
+import { dietData, Meal } from './utils/dietData';
 
 interface NotificationSettings {
   [mealId: string]: boolean;
@@ -16,6 +18,7 @@ const HomePage: React.FC = () => {
   const [notificationSettings, setNotificationSettings] = useState<NotificationSettings>({});
   const [currentTime, setCurrentTime] = useState<string>('');
   const [showNotificationPanel, setShowNotificationPanel] = useState(false);
+  const [selectedMeal, setSelectedMeal] = useState<Meal | null>(null);
 
   // Atualizar horário atual
   useEffect(() => {
@@ -70,6 +73,17 @@ const HomePage: React.FC = () => {
 
   const upcomingMeal = getUpcomingMeal();
 
+  const getNextMeal = () => {
+    const now = new Date();
+    const currentMinutes = now.getHours() * 60 + now.getMinutes();
+    return dietData.find((meal) => {
+      const [hours, minutes] = meal.time.split(':').map(Number);
+      return hours * 60 + minutes > currentMinutes;
+    }) || dietData[0];
+  };
+
+  const nextMeal = getNextMeal();
+
   return (
     <>
       <Head>
@@ -100,9 +114,10 @@ const HomePage: React.FC = () => {
             </div>
           )}
 
-          {/* Resumo da dieta */}
-          <div className="mb-8">
+          {/* Resumo da dieta e contagem regressiva */}
+          <div className="mb-8 grid gap-5 md:grid-cols-2">
             <DietSummary />
+            <MealTimer mealTime={nextMeal.time} mealTitle={nextMeal.title} />
           </div>
 
           {/* Painel de notificações */}
@@ -163,6 +178,7 @@ const HomePage: React.FC = () => {
                 meal={meal}
                 onNotificationToggle={handleNotificationToggle}
                 notificationEnabled={notificationSettings[meal.id] || false}
+                onDetailClick={() => setSelectedMeal(meal)}
               />
             ))}
           </div>
@@ -186,6 +202,7 @@ const HomePage: React.FC = () => {
           </div>
         </footer>
       </div>
+      <MealDetailModal meal={selectedMeal} onClose={() => setSelectedMeal(null)} />
     </>
   );
 };
