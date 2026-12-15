@@ -6,11 +6,11 @@ Repositório público que reúne sistemas comerciais, aplicações web e experim
 
 | Projeto | Descrição baseada no código | Estágio / observações |
 |---|---|---|
-| **Cantina-Total** | Interface para selecionar itens e quantidades, calcular o total e o troco com limite de consumo. | **Demonstração funcional de frontend**; não é um sistema completo de vendas. |
+| **Cantina-Total** | Simulador de compras de cantina escolar: seleção de refrigerante, bolo e água, quantidades, cálculo do total e controle de um saldo inicial. | **Pequeno exercício de frontend**, adequado para demonstração de HTML, CSS e JavaScript. |
 | **PainelPedidos** | Painel web estático de pedidos por status, leitura/atualização no Firebase Realtime Database e dashboard com gráficos. | **Protótipo, não pronto para produção**; sem autenticação de operador no frontend, regras do Firebase não versionadas, campos renderizados por `innerHTML` (risco de XSS), notificações apontam para `127.0.0.1:3000` e o dashboard tem lógica duplicada/inconsistências nos gráficos. |
 | **FullstackPOS** | Sistema Laravel 10/PHP 8.1 com módulos de funcionários, clientes, fornecedores, salários, presença, categorias, produtos, despesas e ponto de venda. | **Protótipo/estudo, não executável como está**; `PosController.php` tem métodos duplicados e estrutura inválida; há rotas destrutivas via `GET` e validação insuficiente a revisar. Dependências, migrações e testes não foram executados. |
 | **PHPTest** | Sistema de gestão de fábrica (Job-Site/G.M.S.) em CodeIgniter, PHP e MySQL, com login, funcionários, salários, inventário, itens, pedidos, produção diária e cálculo de pagamentos. | **Projeto legado/protótipo, não seguro para produção**; consultas SQL montadas por concatenação permitem risco de SQL injection, senha armazenada com MD5, opção de lembrar login grava senha em cookie, CSRF desabilitado, cookies sem flags Secure/HttpOnly e ambiente padrão em development com exibição de erros. Há endpoints sem verificação de sessão/nível de acesso consistente; requer atualização do framework/ambiente, revisão de permissões e validação. Configuração de banco usa credenciais locais de exemplo; instalação e testes não foram executados. |
-| **Ecoar** | Website estático para divulgação de evento, com seções de detalhes, atração, local e contato. | **Protótipo de interface**; conteúdo e imagens de exemplo precisam ser substituídos. |
+| **Ecoar** | Site institucional de um evento cristão de adoração e evangelismo, com apresentação do evento, missão, visão, valores, identidade visual, atração, local e contato. | **Protótipo de site institucional**; reúne páginas de divulgação e apresentação da marca do evento. |
 | **healthcare** | Aplicação Next.js 14/React para cadastro de pacientes, envio de documentos, solicitação e gestão de agendamentos, painel administrativo e notificações via Appwrite; inclui monitoramento Sentry. | **Protótipo avançado, não pronto para produção**; autenticação administrativa somente no cliente (`NEXT_PUBLIC_` + `localStorage`), autorização insuficiente nas Server Actions que manipulam dados de pacientes/agendamentos, dados sensíveis de saúde/documentos exigem revisão LGPD e controles de acesso, variáveis Appwrite sem documentação de configuração, README vazio e build/testes não executados. Twilio consta nas dependências, mas não foi identificada utilização no fluxo inspecionado. |
 | **kdatracker** | Script Python que lê eventos TCPR de servidor King Arthur's Gold e envia estatísticas de kills/deaths para Firebase. | **Ferramenta funcional condicionada à configuração** de servidor, credenciais e Firebase. |
 
@@ -31,7 +31,7 @@ Repositório público que reúne sistemas comerciais, aplicações web e experim
 | **dieta-simples** | Projeto simples relacionado a dieta; requer validação. |
 | **nova-dieta** | Aplicação relacionada a planejamento de dieta; requer validação. |
 | **phpbrew** | Experimento/ferramenta PHP; requer revisão do escopo. |
-| **Pizzaria-Luna** | Template de restaurante Restaurantly/BootstrapMade, mantido como referência de interface — não classificado como produto autoral concluído. |
+| **Pizzaria-Luna** | Site de apresentação de uma pizzaria de Jacutinga, com seções sobre a casa, cardápio, especiais, eventos, galeria, colaboradores, contato e link externo para pedidos. | **Projeto de site institucional**, baseado no template Restaurantly e adaptado à identidade da pizzaria; parte do texto e do cardápio ainda conserva conteúdo demonstrativo. |
 
 ## Tecnologias identificadas
 
